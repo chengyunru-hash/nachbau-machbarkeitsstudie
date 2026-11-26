@@ -1,0 +1,4 @@
+kennzahl,beta,p_wert,r2,beta_studie,r2_studie
+umsatz_konform,0.033,0.004,0.126,0.03,0.135
+capex_konform,0.07,0.017,0.071,0.063,0.073
+opex_konform,0.104,0.001,0.252,0.089,0.228

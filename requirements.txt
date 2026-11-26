@@ -1,0 +1,9 @@
+# Getestet in Google Colab (Python 3.13), November 2026; dort sind alle Pakete vorinstalliert.
+pandas
+numpy
+pyarrow
+torch
+transformers
+statsmodels
+scikit-learn
+matplotlib
